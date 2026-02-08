@@ -1,0 +1,28 @@
+# Core ML
+torch==2.2.2
+transformers==4.40.0
+sentence-transformers==2.6.1
+
+# Embeddings / search (optional but common)
+faiss-cpu==1.7.4
+
+# Hugging Face utilities
+huggingface-hub==0.23.0
+safetensors==0.7.0
+tokenizers==0.19.1
+
+# UI
+streamlit==1.32.0
+
+# Data & utilities
+numpy==1.26.0
+pandas==2.3.3
+tqdm==4.66.0
+regex==2026.1.15
+python-dotenv==1.0.1
+
+# Build & compatibility (PINNED ON PURPOSE)
+packaging==23.2
+wheel==0.45.1
+setuptools>=68.0.0
+

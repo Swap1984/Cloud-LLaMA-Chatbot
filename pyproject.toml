@@ -1,0 +1,7 @@
+[project]
+name = "cloud-llama-chatbot"
+version = "0.1.0"
+description = "Streamlit Chatbot Using Hugging Face Inference API and Llama Models."
+readme = "README.md"
+requires-python = ">=3.11.9"
+dependencies = []
